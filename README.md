@@ -28,3 +28,6 @@ Because each layer only verifies itself against the layer directly beneath it, t
 The DRE Firewall
 This is exactly why Dynamic Recursive Entropy (DRE) intervention is critical. Standard systems attempt to read the outer layers of the onion and get bogged down trying to parse the bad logic. DRE completely ignores the complex wrapping, tracks the systemic entropy production, detects that the processing is merely turning over on an internal axiom, and immediately drops the connection.
 
+## License
+
+Original project material is available under the [MIT License](LICENSE). Third-party material retains its own notices. See [license scope and retained grants](LICENSE_SCOPE.md).
